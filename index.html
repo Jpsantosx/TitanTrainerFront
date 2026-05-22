@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Gerador de Treinos | Personal João Pedro Stadler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <div class="logo">TITAN<spam>TRAINER</spam></div>
+        <div style="font-size: 0.8rem; color: #FFC107;">Personal João Pedro Stadler</div>
+    </div>
+</nav>
+
+<main class="main-container">
+    <!-- Formulário -->
+    <div class="form-card">
+        <h2>Monte seu treino personalizado</h2>
+        <form id="treinoForm">
+            <div class="space-y-4">
+                <div>
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Nível do aluno *</label>
+                    <select id="nivel" required>
+                        <option value="">Selecione o nível</option>
+                        <option value="Iniciante">Iniciante</option>
+                        <option value="Intermediário">Intermediário</option>
+                        <option value="Avançado">Avançado</option>
+                    </select>
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Objetivo principal *</label>
+                    <input type="text" id="objetivo" placeholder="Ex: Hipertrofia, Emagrecimento, Resistência, Força..." required>
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Equipamentos disponíveis (separados por vírgula)</label>
+                    <input type="text" id="equipamentos" placeholder="Ex: halteres, barra, crossover, corda, pesos livres">
+                    <small style="color: #a1a1aa; display: block; margin-top: 0.25rem;">Deixe em branco para usar apenas peso corporal.</small>
+                </div>
+            </div>
+            <button type="submit" class="btn-submit"> GERAR TREINO</button>
+        </form>
+    </div>
+
+    <!-- Área de resultado (começa oculta) -->
+    <div id="resultArea" class="result-card hidden">
+        <div id="resultContent"></div>
+    </div>
+
+    <!-- Loading (inicialmente oculto) -->
+    <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <span>O Personal João Pedro Stadler está montando seu treino...</span>
+    </div>
+</main>
+
+<footer style="text-align: center; padding: 2rem 1rem; border-top: 1px solid #27272a; margin-top: 2rem; color: #71717a; font-size: 0.8rem;">
+    <p>© 2025 • Personal João Pedro Stadler • Treinos inteligentes com IA</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
